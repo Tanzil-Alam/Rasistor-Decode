@@ -1,0 +1,65 @@
+ body {
+      font-family: monospace;
+      background: #F6F4EF;
+      color: #141414;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .resistor {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 40px auto;
+    }
+
+    .wire {
+      width: 60px;
+      height: 10px;
+      background: #999;
+    }
+
+    .body {
+      width: 260px;
+      height: 80px;
+      background: #d8c29d;
+      border: 2px solid #141414;
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+    }
+
+    .band {
+      width: 22px;
+      height: 100%;
+      border-left: 1px solid #000;
+      border-right: 1px solid #000;
+    }
+
+    .controls {
+      margin: 20px 0;
+    }
+
+    select {
+      font-family: monospace;
+      padding: 8px;
+      margin: 5px;
+      border: 1px solid #141414;
+      background: #fff;
+    }
+
+    button {
+      font-family: monospace;
+      font-size: 16px;
+      padding: 10px 24px;
+      margin-top: 15px;
+      background: #F03A17;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+
+    #result {
+      margin-top: 30px;
+      font-size: 20px;
+    }

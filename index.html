@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Resistor Decoder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>4-Band Resistor Decoder</h1>
+
+  <div class="resistor">
+    <div class="wire"></div>
+    <div class="body">
+      <div class="band" id="b1"></div>
+      <div class="band" id="b2"></div>
+      <div class="band" id="b3"></div>
+      <div class="band" id="b4"></div>
+    </div>
+    <div class="wire"></div>
+  </div>
+
+  <div class="controls">
+    <select id="band1" onchange="updateColors()">
+      <option value="0">Black (0)</option>
+      <option value="1">Brown (1)</option>
+      <option value="2">Red (2)</option>
+      <option value="3">Orange (3)</option>
+      <option value="4" selected>Yellow (4)</option>
+      <option value="5">Green (5)</option>
+      <option value="6">Blue (6)</option>
+      <option value="7">Violet (7)</option>
+      <option value="8">Gray (8)</option>
+      <option value="9">White (9)</option>
+    </select>
+
+    <select id="band2" onchange="updateColors()">
+      <option value="0">Black (0)</option>
+      <option value="1">Brown (1)</option>
+      <option value="2">Red (2)</option>
+      <option value="3">Orange (3)</option>
+      <option value="4">Yellow (4)</option>
+      <option value="5">Green (5)</option>
+      <option value="6">Blue (6)</option>
+      <option value="7" selected>Violet (7)</option>
+      <option value="8">Gray (8)</option>
+      <option value="9">White (9)</option>
+    </select>
+
+    <select id="band3" onchange="updateColors()">
+      <option value="1">Black (x1)</option>
+      <option value="10">Brown (x10)</option>
+      <option value="100" selected>Red (x100)</option>
+      <option value="1000">Orange (x1k)</option>
+      <option value="10000">Yellow (x10k)</option>
+      <option value="100000">Green (x100k)</option>
+      <option value="1000000">Blue (x1M)</option>
+    </select>
+
+    <select id="band4" onchange="updateColors()">
+      <option value="5" selected>Gold (±5%)</option>
+      <option value="10">Silver (±10%)</option>
+    </select>
+  </div>
+
+  <button onclick="decode()">Decode</button>
+
+  <div id="result">Press Decode to see value</div>
+
+  <script src="script.js"></script>
+  
+
+</body>
+</html>
