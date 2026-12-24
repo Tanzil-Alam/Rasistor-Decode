@@ -47,10 +47,11 @@ The hardest part of this project was getting the resistor visual and color-to-va
 
 # Demo
 
-
+https://tanzil-alam.github.io/Rasistor-Decode/
 
 # Image
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4e01afb5-b926-449a-9f5f-0736b3a3e774" />
 
 
 # Thank you
